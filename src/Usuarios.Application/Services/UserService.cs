@@ -42,5 +42,6 @@ public sealed class UserService(IUserRepository repository)
             command.Nome,
             command.DtNascimento,
             command.Status,
-            command.Telefones.ToArray());
+            command.Telefones.ToArray(),
+            command.UserType);
 }

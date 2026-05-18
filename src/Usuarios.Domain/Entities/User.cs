@@ -1,3 +1,5 @@
+using Usuarios.Domain.Enums;
+
 namespace Usuarios.Domain.Entities;
 
 public sealed record User(
@@ -5,4 +7,5 @@ public sealed record User(
     string Nome,
     DateOnly DtNascimento,
     bool Status,
-    IReadOnlyList<string> Telefones);
+    IReadOnlyList<string> Telefones,
+    UserType UserType);

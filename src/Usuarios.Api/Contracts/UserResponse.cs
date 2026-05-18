@@ -1,5 +1,6 @@
 using System.Text.Json.Serialization;
 using Usuarios.Domain.Entities;
+using Usuarios.Domain.Enums;
 
 namespace Usuarios.Api.Contracts;
 
@@ -16,6 +17,8 @@ public sealed class UserResponse
 
     public IReadOnlyList<string> Telefones { get; init; } = [];
 
+    public UserType UserType { get; init; }
+
     public static UserResponse FromDomain(User user) =>
         new()
         {
@@ -23,6 +26,7 @@ public sealed class UserResponse
             Nome = user.Nome,
             DtNascimento = user.DtNascimento,
             Status = user.Status,
-            Telefones = user.Telefones.ToArray()
+            Telefones = user.Telefones.ToArray(),
+            UserType = user.UserType
         };
 }

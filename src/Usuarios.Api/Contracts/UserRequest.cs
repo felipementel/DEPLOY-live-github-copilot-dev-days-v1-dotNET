@@ -1,6 +1,7 @@
 using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
 using Usuarios.Application.Commands;
+using Usuarios.Domain.Enums;
 
 namespace Usuarios.Api.Contracts;
 
@@ -20,6 +21,8 @@ public sealed class UserRequest
 
     public IReadOnlyList<string> Telefones { get; init; } = [];
 
+    public UserType UserType { get; init; }
+
     public SaveUserCommand ToCommand() =>
-        new(Id, Nome, DtNascimento, Status, Telefones.ToArray());
+        new(Id, Nome, DtNascimento, Status, Telefones.ToArray(), UserType);
 }
