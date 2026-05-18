@@ -1,6 +1,7 @@
 using Usuarios.Adapters.Repositories;
 using Usuarios.Application.Commands;
 using Usuarios.Application.Services;
+using Usuarios.Domain.Enums;
 using Usuarios.Domain.Errors;
 
 namespace Usuarios.Tests.Application;
@@ -45,7 +46,8 @@ public sealed class UserServiceTests
                 "Ana",
                 new DateOnly(1988, 5, 20),
                 false,
-                ["11888887777"]));
+                ["11888887777"],
+                UserType.Regular));
 
         Assert.Equal(1, updatedUser.Id);
         Assert.Equal("Ana", updatedUser.Nome);
@@ -67,5 +69,6 @@ public sealed class UserServiceTests
             nome,
             new DateOnly(1990, 1, 10),
             true,
-            ["11999990000", "1133334444"]);
+            ["11999990000", "1133334444"],
+            UserType.Regular);
 }

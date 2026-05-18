@@ -104,5 +104,5 @@ Analise do pull request seguindo os seguintes critérios:
 - Forneça orientações sobre o processo de revisão, como quem deve revisar o código, quais áreas específicas devem ser focadas ou se há alguma etapa adicional necessária antes da revisão, como a execução de testes locais ou a verificação de dependências.
 - Coloque uma tag adequada para indicar o status do pull request, utilizando as tags disponíveis no repositório.
 - Se houver alguma informação faltando ou se o pull request não atender aos critérios mínimos, forneça um feedback construtivo e solicite as correções necessárias para avançar com a revisão.
-- Se estiver tudo correto, atribua para o usuario @felipementel e adicione um comentário de aprovação, indicando que o pull request está pronto para revisão.
+- Se estiver tudo correto (principalmente com a descricao preenchida), atribua para o usuario @felipementel e adicione um comentário de aprovação, indicando que o pull request está pronto para revisão.
 - Escreva um poema para deixar o desenvolvedor feliz da vida!
